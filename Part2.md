@@ -24,4 +24,21 @@ When the game starts a directed weighted graph  will be loaded  and according to
 
 "תמונה של המשחק רץ"
 
+
+
+
+***
+
+Grades
+
+***
+
+| Function  | Explanation |
+| ------------- | ------------- |
+|     |       |
+|     |       |
+|     |       |
+|     |       |
+|     |       |
+|     |       |
  
