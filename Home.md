@@ -9,3 +9,4 @@ The game itself isnt manual but automatic and we had to write an  algorithm so t
 
 
 "picture of the game"
+![](C:\Users\User\Desktop)
